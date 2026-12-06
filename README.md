@@ -19,7 +19,7 @@
 
 ### ⚡ Snapshot
 - 🔭 **Building:** Production LLM agents, RAG pipelines, and low-latency OCR/document extraction systems at **Appedology**
-- 🎓 **Studying:** **MS in Data Science** at **FAST - NUCES**, diving deeper into Big Data and scalable ML systems
+- 🎓 **Studying:** **MS in Data Science** at **FAST - NUCES**, diving deeper into data Science and scalable ML systems
 - 🧠 **Interests:** Agentic workflows (MCP, tool calling), multimodal document understanding, and real-time computer vision
 - ✍️ **Writing:** Sharing practical AI/ML breakdowns on [Medium](https://medium.com/@nimarta_tejwani)
 - 📫 **Reach me:** [nimarta.tejwani@gmail.com](mailto:nimarta.tejwani@gmail.com)

@@ -17,7 +17,7 @@
   <a href="https://medium.com/@nimarta_tejwani" target="_blank">
     <img src="https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white" alt="Medium" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=nimarta-tejwani&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  
 </p>
 
 ---
